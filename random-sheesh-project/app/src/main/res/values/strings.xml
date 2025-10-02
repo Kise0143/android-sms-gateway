@@ -1,0 +1,9 @@
+<resources>
+	<string name="app_name">ECOSCAN</string>
+	<string name="headline">ECOSCAN: WASTE CLASSIFICATION APP</string>
+	<string name="subline">USING IMAGE RECOGNITION.</string>
+	<string name="scan_photo">Scan Photo</string>
+	<string name="about_app">About App</string>
+	<string name="back_home">Back to Home</string>
+</resources>
+
